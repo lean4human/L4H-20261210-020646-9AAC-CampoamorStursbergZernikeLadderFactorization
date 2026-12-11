@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first order and the all-zero coefficient list are included. The source starts the conjecture at order one.",
+      "clause": "order-and-coefficients",
+      "conclusion": "The witnesses may depend on both the chosen order and coefficients, as given by the order of the universal and existential binders.",
+      "definitions": "A finite coefficient list is encoded by a sequence on the natural numbers. The Hamiltonian and both factors use exactly the indices from one through the given order.",
+      "dependencies": "The Hamiltonian and both factors restrict their sums to the same closed interval, making the other entries of the sequence irrelevant.",
+      "hypotheses": "The sole input restriction is positivity of the order. The coefficients may be arbitrary complex numbers, including zero.",
+      "nonvacuity": "Order one and the zero sequence meet the input conditions, and a complex sequence can realize any finite coefficient list.",
+      "quantifiers": "For each natural number at least one, all complex coefficient sequences are quantified before either symmetry is chosen.",
+      "scope_and_credit": "Conjecture One part one supplies these quantifiers for part three. This polynomial version covers the real and purely imaginary choices discussed in Section Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Constants belong to the carrier and have zero partial derivatives. The algebra unit acts as the identity on every polynomial.",
+      "clause": "polynomial-operator-realization",
+      "conclusion": "Both displayed actions are realized as endomorphisms of the complex polynomials in two variables.",
+      "definitions": "Position multiplies by the coordinate polynomial. Momentum acts by the corresponding partial derivative scaled by the negative imaginary unit.",
+      "dependencies": "The definitions use multivariate polynomial variables, partial derivatives and complex-linear maps from Mathlib.",
+      "hypotheses": "Products mean composition of complex-linear operators. Paper indices one and two become Lean indices zero and one.",
+      "nonvacuity": "The unit polynomial and the two coordinate polynomials belong to the carrier and exhibit the stated actions.",
+      "quantifiers": "Each of the two coordinate operators acts on every element of the same complex polynomial space.",
+      "scope_and_credit": "Page five, Equation Two dot One gives the differential realization. The registration specifies polynomial wavefunctions as its carrier.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the coefficients are all zero, the Hamiltonian is the sum of the two squared momenta and angular momentum remains defined.",
+      "clause": "hamiltonian-and-angular-momentum",
+      "conclusion": "The Hamiltonian is the sum of the two momentum squares plus the polynomial in the dot operator. Angular momentum also defines the first generator.",
+      "definitions": "The dot operator sums the same-index position-momentum products. Angular momentum subtracts the reversed cross-index term from the first cross-index term.",
+      "dependencies": "These definitions use the two pairs of position and momentum operators and the indicated finite sum.",
+      "hypotheses": "The sum uses complex scalars and operator powers formed by composition, with the order of factors fixed as written.",
+      "nonvacuity": "Both expressions are endomorphisms on the entire polynomial space and are defined for every allowed coefficient choice.",
+      "quantifiers": "One Hamiltonian is specified for each admitted order and sequence. The definition of angular momentum is uniform in those parameters.",
+      "scope_and_credit": "Pages five and six, Equations Two dot Three and Two dot Five, give the Hamiltonian and angular momentum used by the third part of the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree cutoff excludes constant monomials as generators and the span contains zero. At order one its generators have degree two.",
+      "clause": "normal-correction-space",
+      "conclusion": "The two defining bounds and the grading condition describe all the allowed generators and bound the momentum order of each correction by the chosen order.",
+      "definitions": "Both position powers precede both momentum powers, and the sum of the position exponents equals the sum of the momentum exponents.",
+      "dependencies": "The definition uses the same position and momentum operators and Mathlib linear span.",
+      "hypotheses": "The total degree is positive and at most twice the chosen order. The span is taken over the complex scalars.",
+      "nonvacuity": "A product of a position and its corresponding momentum has degree two and grading zero, meeting the claimed bounds at every admitted order.",
+      "quantifiers": "For each admitted order the generators of the span are indexed by four nonnegative integer exponents.",
+      "scope_and_credit": "Page six and Equation Two dot Six prescribe this correction form. The target records the order bound and allows degenerate coefficients.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero corrections qualify. In the kinetic case the required momentum squares already commute with the Hamiltonian.",
+      "clause": "two-commuting-symmetries",
+      "conclusion": "Both IsSymmetry conjuncts assert the stated correction memberships and the vanishing of both commutators with the Hamiltonian.",
+      "definitions": "The unprimed symmetry uses the second momentum square and the primed symmetry uses the first momentum square.",
+      "dependencies": "Lean lines twenty-three and twenty-four define IsSymmetry as correction membership and commutation.",
+      "hypotheses": "Each difference from its assigned square belongs to the same correction span. Each commutator uses the specified Hamiltonian.",
+      "nonvacuity": "The zero coefficients give a concrete example of the two symmetry witnesses. The fixed theorem supplies witnesses for all allowed choices.",
+      "quantifiers": "The two symmetries are chosen jointly for the same admissible order and sequence, before choosing the number and ladder operators.",
+      "scope_and_credit": "Equations Two dot Six and Two dot Seven supply the stipulated symmetries in Conjecture One part three. Part two treats algebraic independence separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The adjoin construction is defined even for dependent generators. The three membership clauses apply to degenerate coefficient choices.",
+      "clause": "generated-subalgebra",
+      "conclusion": "The three Algebra.adjoin memberships use the identical generator set and hold jointly with all four algebraic relations.",
+      "definitions": "The first generator is angular momentum. The second is half the primed-minus-unprimed difference and the third is the commutator of the first with the second.",
+      "dependencies": "Lean lines twenty-six through thirty define the three generators, and Algebra.adjoin implements closure under the complex algebra operations.",
+      "hypotheses": "The containing algebra is the unital complex subalgebra of the polynomial endomorphisms generated by the stated three operators.",
+      "nonvacuity": "The generated subalgebra contains its unit and generators. The pinned theorem exhibits the required witnesses within it.",
+      "quantifiers": "There exist three number and ladder operators for the same chosen pair of symmetries and in one common generated subalgebra.",
+      "scope_and_credit": "Page seven, Equation Two dot Eight and the introduction to Equation Two dot Nine identify the three generators and the change to number and ladder operators.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero coefficients the factors reduce to one quarter of the Hamiltonian and the Hamiltonian itself. The same definitions apply at order one.",
+      "clause": "ordered-structure-factors",
+      "conclusion": "The two factors and their ordered product reproduce the expressions of Equation Five dot One and Equation Two dot Ten.",
+      "definitions": "The first factor scales its entire difference by a quarter and uses powers of twice the imaginary unit. The second uses powers of negative twice the imaginary unit and powers of the number operator minus the identity.",
+      "dependencies": "These definitions use finite sums, scalar action, the identity, and composition in the endomorphism algebra.",
+      "hypotheses": "Both sums include every index from one through the chosen order. The product composes the first factor on the left and the second on the right.",
+      "nonvacuity": "Finite sums and operator powers are defined for every allowed parameter choice, and the quarter is a complex scalar.",
+      "quantifiers": "Both factors use the same order and coefficient sequence as the Hamiltonian. The identities evaluate them at the number operator and its unit shift.",
+      "scope_and_credit": "Page nineteen, Equation Five dot One gives the factors. The following paragraph discusses factor commutation and the nominal Higgs algebra order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The same signs apply at the least admitted order and with any vanishing coefficients.",
+      "clause": "signed-ladder-commutators",
+      "conclusion": "The commutator with the number operator equals the raising operator in one case and the negative of the lowering operator in the other.",
+      "definitions": "Each bracket is the product in displayed order minus the product in reverse order, with the positive sign attached to the raising operator.",
+      "dependencies": "These equalities use subtraction, negation and composition of the selected complex-linear endomorphisms.",
+      "hypotheses": "The three operators are endomorphisms in the same generated algebra, as required by the preceding membership clauses.",
+      "nonvacuity": "The signed commutators are simultaneous requirements on the same witnesses as the product relations. The fixed theorem supplies them.",
+      "quantifiers": "Both signs are required for one number operator and the two jointly selected ladder operators at every admissible parameter choice.",
+      "scope_and_credit": "Page seven, the first relation in Equation Two dot Nine, provides both signed ladder relations in the third part of Conjecture One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The shift is an operation in the same endomorphism algebra, including the kinetic case and order one.",
+      "clause": "product-and-unit-shift",
+      "conclusion": "Lean gives the ordered product and the shifted-minus-unshifted commutator. Their conjunction entails that the reverse ordered product is the shifted value.",
+      "definitions": "The product with the raising operator first is the unshifted structure function. The lowering-first commutator equals the value shifted by the unit minus the unshifted value.",
+      "dependencies": "The equations use composition and the ordered factor product for the specified Hamiltonian, along with addition of the identity and subtraction.",
+      "hypotheses": "The shift is by the identity endomorphism and applies only to the number operator. Both evaluations retain the same Hamiltonian.",
+      "nonvacuity": "Both equations impose simultaneous conditions on the same witness triple on the nonzero polynomial space. The upstream theorem supplies the triple.",
+      "quantifiers": "The same number and ladder operators satisfy both identities for each permitted order and coefficient sequence.",
+      "scope_and_credit": "The second relation in Equation Two dot Nine and Equation Two dot Ten finish the operator identities. The finite-dimensional representation and spectral questions are distinct.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e4ec2b221910247b2d48ab37bfafd8a81a15942ba2ce95d5013dec7835ca25b7",
+  "repository": "lean4human/L4H-20261210-020646-9AAC-CampoamorStursbergZernikeLadderFactorization",
+  "reviewer_operation": "site-review-qscf6EHVYORBa9T-zr1N80A7f2Q33Oy4Elnumz4DXBk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original authors ask for the arbitrary-order factorization in Conjecture One part three on page nineteen of the fixed paper. Its prescribed symmetries trace to part one and the equations on pages five through seven. The frozen manuscript and Lean account for the positive order and all coefficients, the polynomial differential realization, Hamiltonian, correction span and both symmetries, the generated algebra, both factors and every ladder identity. Part two on algebraic independence and the later representation and spectrum questions have distinct obligations. The separately credited Trureturing theorem proves the polynomial formulation in the affirmative.",
+  "source_digest": "d5a8e5b7bcd2b8e3bdf2c2778bb145c1067df4f523babf13587caf5af0e952b8",
+  "target_id": "proposition"
+}

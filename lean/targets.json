@@ -24,6 +24,30 @@
           "value": "该分解给出任意阶广义量子 Zernike Hamiltonian 的变形振子代数结构函数的算子恒等式，可作为研究有限维表示与可能的能谱的代数基础。"
         }
       },
+      "review": {
+        "boundary_cases": "Order one, zero coefficients and a zero correction are included. The correction generators have positive degree, the correction order is bounded above, and the shift adds the identity to the number operator.",
+        "correspondence": {
+          "conclusion": "Two symmetries of the prescribed form and three operators in the common generated unital algebra exist. They satisfy the two signed commutators, the raising-then-lowering product and the shifted-minus-unshifted commutator.",
+          "correspondence": "The identities are equalities of complex-linear endomorphisms. Lean indexes the coordinates by zero and one. It represents both correction memberships and all three adjoin memberships and preserves the two factor signs and the two unit shifts.",
+          "definitions": "Pages five through seven specify the differential operators, Hamiltonian, angular momentum, correction span, both commuting symmetries, the generators and the ladder relations. Page nineteen specifies the structure factors.",
+          "hypotheses": "The order is any positive integer and the coefficients are arbitrary complex numbers in the polynomial formulation. Only the finite coefficient list through that order is used. The operators act on two-variable complex polynomials.",
+          "reviewer": "site-review-qscf6EHVYORBa9T-zr1N80A7f2Q33Oy4Elnumz4DXBk",
+          "scope": "The registered claim is the operator factorization in the third part of Conjecture One with the specified symmetry prerequisites. Algebraic independence, exact order under degenerate coefficients, representation existence and physical spectra have separate scope.",
+          "source_statement": "The five paper authors state Conjecture One part three on page nineteen of the fixed arXiv version. They ask for number and ladder operators obtained from the three symmetry generators and satisfying the ladder relations with the stated factors."
+        },
+        "dependencies": "The frozen Lean target imports Mathlib and gives its own definitions. The later proof candidate cites the separately credited Trureturing theorem with the corresponding proposition.",
+        "domains": "Positive natural numbers index the order. Coefficients are complex scalars. The operators are complex-linear endomorphisms of the two-variable polynomial space with composition as product.",
+        "evidence": {
+          "audit_sha256": "48566bd1b94ee41d60d4b18246b0eedf23d5762dbfc5cdc41507f602a25fb1ed",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e4ec2b221910247b2d48ab37bfafd8a81a15942ba2ce95d5013dec7835ca25b7"
+        },
+        "nonvacuity": "Order one and the zero coefficient sequence satisfy the quantified inputs on a nonzero polynomial space. The fixed theorem supplies simultaneous witnesses for all admitted inputs.",
+        "preparer": "site-publication-f4950bf406972ee1cb51dc535923c422b8170e52",
+        "reviewer": "site-review-qscf6EHVYORBa9T-zr1N80A7f2Q33Oy4Elnumz4DXBk",
+        "source_sha256": "d5a8e5b7bcd2b8e3bdf2c2778bb145c1067df4f523babf13587caf5af0e952b8",
+        "target_digest": "f7ae275132ad7d4a56c8c981ce2751e13cb93abdfac440f4d6eed9b7e57ddec5"
+      },
       "source": {
         "authors": [
           "Rutwig Campoamor-Stursberg",
@@ -38,7 +62,7 @@
         "revision": "f4950bf406972ee1cb51dc535923c422b8170e52",
         "sha256": "d5a8e5b7bcd2b8e3bdf2c2778bb145c1067df4f523babf13587caf5af0e952b8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f7ae275132ad7d4a56c8c981ce2751e13cb93abdfac440f4d6eed9b7e57ddec5"
     }
   }
